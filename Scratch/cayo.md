@@ -11,4 +11,4 @@
   - Product support
 - Backlog
 
-  - 3-5 days depending on complexity
+  - Turn around in contract is 3-5 days depending on complexity
