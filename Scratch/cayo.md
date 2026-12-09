@@ -13,6 +13,10 @@
 
     - Events - Tradeshow backgrounds
     - Collateral
+
+      - Print
+      - Virtual
+      - <br />
     - ABM campaigns
     - Website redesign
   - C
