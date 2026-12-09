@@ -17,6 +17,8 @@
       - Print
       - Virtual
       - <br />
+    - Video intro/outros
+    - <br />
     - ABM campaigns
     - Website redesign
   - <br />
