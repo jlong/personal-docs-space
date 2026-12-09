@@ -9,7 +9,10 @@
 - Instrumental as a thought partner
 
   - ABM work has been a huge lift
-  - <br />
+  - A limitless supply of work for Cayo
+
+    - Tradeshow backgrounds
+    - <br />
 
 - Expanded time & commitment
 
