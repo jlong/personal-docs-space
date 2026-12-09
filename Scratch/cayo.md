@@ -4,4 +4,9 @@
 
   - Can drop his other side clients
   - Fully devoted to opine
-- More bandwidth means 
+- More bandwidth means
+
+  - Creative design
+  - Motion
+  - Product support
+- <br />
