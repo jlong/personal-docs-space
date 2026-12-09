@@ -2,7 +2,7 @@
 
 - Currently doing 20-25hrs week ($4,500)
 
-- Fixed monthly retainer ()
+- Fixed monthly retainer
 
 - Full time would be 35-40hrs
 
@@ -12,6 +12,8 @@
   - A limitless supply of work for Cayo
 
     - Tradeshow backgrounds
+    - ABM campaigns
+    - Website redesign
     - <br />
 
 - Expanded time & commitment
