@@ -18,5 +18,5 @@
   - Turn around could be much shorter, maybe within a day
 - Examples
 
-  - Owl work - two weeks from when the project was presented to when he was able to begin commitments 
+  - Owl work - two weeks from when the project was presented to when he was able to begin commitments mainly because ABM ads were the top priority and iterations on that pushed the work back. Full time hours would mean faster iterations.
   - <br />
