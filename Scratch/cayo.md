@@ -18,7 +18,7 @@
       - Virtual
       - <br />
     - Video intro/outros
-    - <br />
+    - Ad assets
     - ABM campaigns
     - Website redesign
   - <br />
