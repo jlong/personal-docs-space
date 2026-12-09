@@ -11,10 +11,11 @@
   - ABM work has been a huge lift
   - A limitless supply of work for Cayo
 
-    - Tradeshow backgrounds
+    - Events - Tradeshow backgrounds
+    - Collateral
     - ABM campaigns
     - Website redesign
-    - <br />
+  - C
 
 - Expanded time & commitment
 
