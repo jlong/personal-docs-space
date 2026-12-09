@@ -19,7 +19,7 @@
       - <br />
     - ABM campaigns
     - Website redesign
-  - C
+  - <br />
 
 - Expanded time & commitment
 
