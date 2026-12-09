@@ -1,6 +1,6 @@
 # Cayo
 
-- Currently doing 20-25hrs week ($
+- Currently doing 20-25hrs week ($4500)
 - Fixed monthly retainer ()
 
   <br />
