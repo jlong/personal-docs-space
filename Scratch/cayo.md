@@ -1,5 +1,7 @@
 # Cayo
 
+- Currently doing 20-25hrs week
+- <br />
 - Expanded time & commitment
 
   - Can drop his other side clients
