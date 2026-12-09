@@ -13,4 +13,4 @@
 
   - Turn around in contract is 3-5 days depending on complexity
   - In practice things can push beyond this
-  - <br />
+  - Turn around could be much shorter, maybe within a day
