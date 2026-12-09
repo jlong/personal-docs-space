@@ -1,7 +1,9 @@
 # Cayo
 
 - Currently doing 20-25hrs week
-- <br />
+- Fixed monthly retainer ()
+
+  <br />
 - Full time would be 35-40hrs
 - Expanded time & commitment
 
