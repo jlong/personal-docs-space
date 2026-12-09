@@ -6,6 +6,11 @@
 
 - Full time would be 35-40hrs
 
+- Instrumental as a thought partner
+
+  - ABM work has been a huge lift
+  - <br />
+
 - Expanded time & commitment
 
   - Can drop his other side clients
