@@ -16,12 +16,11 @@
 
       - Print
       - Virtual
-      - <br />
     - Video intro/outros
+    - Blog images
     - Ad assets
     - ABM campaigns
     - Website redesign
-  - <br />
 
 - Expanded time & commitment
 
